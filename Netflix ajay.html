@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<!-- saved from url=(0058)https://readdy.link/share/1bbf9133c039ffeb255b486f3075360e -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script type="text/javascript" crossorigin="anonymous" async="" src="./Netflix ajay_files/array.js.download"></script><script src="./Netflix ajay_files/e.js.download"></script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+    <script src="./Netflix ajay_files/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./Netflix ajay_files/css2" rel="stylesheet">
+    <link rel="stylesheet" href="./Netflix ajay_files/remixicon.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#e50914',
+                        secondary: '#f5f5f1'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+        .scroll-container {
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+        .scroll-container::-webkit-scrollbar {
+            display: none;
+        }
+        .content-row {
+            scroll-behavior: smooth;
+        }
+        .thumbnail-hover {
+            transition: all 0.3s ease;
+        }
+        .thumbnail-hover:hover {
+            transform: scale(1.05);
+            z-index: 10;
+        }
+        .progress-bar {
+            background: linear-gradient(90deg, #e50914 var(--progress, 0%), #333 var(--progress, 0%));
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.16 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0px}.bottom-0{bottom:0px}.left-0{left:0px}.left-2{left:0.5rem}.right-0{right:0px}.right-2{right:0.5rem}.top-0{top:0px}.top-2{top:0.5rem}.z-10{z-index:10}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mt-16{margin-top:4rem}.mt-2{margin-top:0.5rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-1{height:0.25rem}.h-36{height:9rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-8{height:2rem}.h-full{height:100%}.h-screen{height:100vh}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-64{width:16rem}.w-8{width:2rem}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-6xl{max-width:72rem}.max-w-lg{max-width:32rem}.flex-none{flex:none}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-8{gap:2rem}.space-x-2 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.5rem * var(--tw-space-x-reverse));margin-left:calc(0.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-4 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1rem * var(--tw-space-x-reverse));margin-left:calc(1rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-6 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1.5rem * var(--tw-space-x-reverse));margin-left:calc(1.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-8 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(2rem * var(--tw-space-x-reverse));margin-left:calc(2rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-12 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(3rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(3rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.overflow-x-auto{overflow-x:auto}.overflow-x-hidden{overflow-x:hidden}.whitespace-nowrap{white-space:nowrap}.\!rounded-button{border-radius:8px !important}.rounded{border-radius:8px}.rounded-button{border-radius:8px}.rounded-full{border-radius:9999px}.rounded-sm{border-radius:4px}.rounded-b{border-bottom-right-radius:8px;border-bottom-left-radius:8px}.border{border-width:1px}.border-gray-600{--tw-border-opacity:1;border-color:rgb(75 85 99 / var(--tw-border-opacity, 1))}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.bg-gray-600{--tw-bg-opacity:1;background-color:rgb(75 85 99 / var(--tw-bg-opacity, 1))}.bg-gray-800{--tw-bg-opacity:1;background-color:rgb(31 41 55 / var(--tw-bg-opacity, 1))}.bg-gray-900{--tw-bg-opacity:1;background-color:rgb(17 24 39 / var(--tw-bg-opacity, 1))}.bg-green-600{--tw-bg-opacity:1;background-color:rgb(22 163 74 / var(--tw-bg-opacity, 1))}.bg-primary{--tw-bg-opacity:1;background-color:rgb(229 9 20 / var(--tw-bg-opacity, 1))}.bg-red-600{--tw-bg-opacity:1;background-color:rgb(220 38 38 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-opacity-0{--tw-bg-opacity:0}.bg-opacity-70{--tw-bg-opacity:0.7}.bg-opacity-90{--tw-bg-opacity:0.9}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-black{--tw-gradient-from:#000 var(--tw-gradient-from-position);--tw-gradient-to:rgb(0 0 0 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-black\/70{--tw-gradient-to:rgb(0 0 0 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), rgb(0 0 0 / 0.7) var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-transparent{--tw-gradient-to:transparent var(--tw-gradient-to-position)}.object-cover{object-fit:cover}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-4{padding-left:1rem;padding-right:1rem}.px-8{padding-left:2rem;padding-right:2rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pt-16{padding-top:4rem}.font-\[\'Pacifico\'\]{font-family:'Pacifico'}.text-2xl{font-size:1.5rem;line-height:2rem}.text-5xl{font-size:3rem;line-height:1}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-black{--tw-text-opacity:1;color:rgb(0 0 0 / var(--tw-text-opacity, 1))}.text-gray-200{--tw-text-opacity:1;color:rgb(229 231 235 / var(--tw-text-opacity, 1))}.text-gray-300{--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-primary{--tw-text-opacity:1;color:rgb(229 9 20 / var(--tw-text-opacity, 1))}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:bg-gray-200:hover{--tw-bg-opacity:1;background-color:rgb(229 231 235 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-500:hover{--tw-bg-opacity:1;background-color:rgb(107 114 128 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-700:hover{--tw-bg-opacity:1;background-color:rgb(55 65 81 / var(--tw-bg-opacity, 1))}.hover\:bg-opacity-30:hover{--tw-bg-opacity:0.3}.hover\:text-gray-300:hover{--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}@media (min-width: 768px){.md\:flex{display:flex}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.md\:text-7xl{font-size:4.5rem;line-height:1}.md\:text-xl{font-size:1.25rem;line-height:1.75rem}}</style><link type="image/png" rel="icon" href="https://public.readdy.ai/gen_page/readdy-logo.png"><link rel="stylesheet" href="./Netflix ajay_files/css2(1)"></head>
+<body class="bg-black text-white overflow-x-hidden">
+    <header class="fixed top-0 left-0 right-0 z-50 bg-black bg-opacity-90 backdrop-blur-sm transition-all duration-300">
+        <div class="flex items-center justify-between px-8 py-4">
+            <div class="flex items-center space-x-8">
+                <div class="text-primary text-2xl font-bold font-[&#39;Pacifico&#39;]">Netflix</div>
+                <nav class="hidden md:flex space-x-6">
+                    <a href="https://readdy.link/share/1bbf9133c039ffeb255b486f3075360e#" class="text-white hover:text-gray-300 transition-colors">Home</a>
+                    <a href="https://readdy.link/share/1bbf9133c039ffeb255b486f3075360e#" class="text-gray-300 hover:text-white transition-colors">TV Shows</a>
+                    <a href="https://readdy.link/share/1bbf9133c039ffeb255b486f3075360e#" class="text-gray-300 hover:text-white transition-colors">Movies</a>
+                    <a href="https://readdy.link/share/1bbf9133c039ffeb255b486f3075360e#" class="text-gray-300 hover:text-white transition-colors">New &amp; Popular</a>
+                    <a href="https://readdy.link/share/1bbf9133c039ffeb255b486f3075360e#" class="text-gray-300 hover:text-white transition-colors">My List</a>
+                </nav>
+            </div>
+            <div class="flex items-center space-x-4">
+                <div class="w-6 h-6 flex items-center justify-center">
+                    <i class="ri-search-line text-white hover:text-gray-300 cursor-pointer"></i>
+                </div>
+                <div class="w-6 h-6 flex items-center justify-center">
+                    <i class="ri-notification-line text-white hover:text-gray-300 cursor-pointer"></i>
+                </div>
+                <div class="flex items-center space-x-2 cursor-pointer">
+                    <div class="w-8 h-8 bg-primary rounded-sm flex items-center justify-center">
+                        <i class="ri-user-fill text-white text-sm"></i>
+                    </div>
+                    <div class="w-4 h-4 flex items-center justify-center">
+                        <i class="ri-arrow-down-s-line text-white text-sm"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-16">
+        <section class="relative h-screen flex items-center" style="background-image: url(&#39;https://readdy.ai/api/search-image?query=cinematic%20movie%20scene%20with%20dramatic%20lighting%2C%20dark%20atmospheric%20background%20with%20subtle%20red%20accents%2C%20professional%20film%20production%20quality%2C%20moody%20and%20immersive%20environment%20perfect%20for%20streaming%20platform%20hero%20banner&amp;width=1920&amp;height=1080&amp;seq=hero1&amp;orientation=landscape&#39;); background-size: cover; background-position: center;">
+            <div class="absolute inset-0 bg-gradient-to-r from-black via-black/70 to-transparent"></div>
+            <div class="relative z-10 w-full px-8 max-w-2xl">
+                <div class="mb-4">
+                    <span class="bg-red-600 text-white px-2 py-1 text-sm rounded">TV-MA</span>
+                </div>
+                <h1 class="text-5xl md:text-7xl font-bold mb-4">Stranger Things</h1>
+                <p class="text-lg md:text-xl text-gray-200 mb-6 max-w-lg">When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.</p>
+                <div class="flex space-x-4">
+                    <button class="bg-white text-black px-8 py-3 rounded-button font-semibold flex items-center space-x-2 hover:bg-gray-200 transition-colors whitespace-nowrap !rounded-button">
+                        <div class="w-5 h-5 flex items-center justify-center">
+                            <i class="ri-play-fill"></i>
+                        </div>
+                        <span>Play</span>
+                    </button>
+                    <button class="bg-gray-600 bg-opacity-70 text-white px-8 py-3 rounded-button font-semibold flex items-center space-x-2 hover:bg-gray-500 transition-colors whitespace-nowrap !rounded-button">
+                        <div class="w-5 h-5 flex items-center justify-center">
+                            <i class="ri-information-line"></i>
+                        </div>
+                        <span>More Info</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="px-8 py-12 space-y-12">
+            <div class="content-section">
+                <div class="flex items-center justify-between mb-4">
+                    <h2 class="text-2xl font-bold">Trending Now</h2>
+                    <div class="flex space-x-2">
+                        <button class="w-8 h-8 bg-gray-800 rounded-full flex items-center justify-center hover:bg-gray-700 transition-colors" onclick="scrollRow(&#39;trending&#39;, -1)">
+                            <div class="w-4 h-4 flex items-center justify-center">
+                                <i class="ri-arrow-left-s-line"></i>
+                            </div>
+                        </button>
+                        <button class="w-8 h-8 bg-gray-800 rounded-full flex items-center justify-center hover:bg-gray-700 transition-colors" onclick="scrollRow(&#39;trending&#39;, 1)">
+                            <div class="w-4 h-4 flex items-center justify-center">
+                                <i class="ri-arrow-right-s-line"></i>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+                <div id="trending" class="flex space-x-4 overflow-x-auto scroll-container content-row">
+                    <div class="thumbnail-hover flex-none w-64 cursor-pointer">
+                        <div class="relative">
+                            <img src="./Netflix ajay_files/search-image" alt="The Witcher" class="w-full h-36 object-cover rounded">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 hover:bg-opacity-30 transition-all duration-300 rounded"></div>
+                        </div>
+                        <h3 class="text-sm font-medium mt-2">The Witcher</h3>
+                    </div>
+                    <div class="thumbnail-hover flex-none w-64 cursor-pointer">
+                        <div class="relative">
+                            <img src="./Netflix ajay_files/search-image(1)" alt="Dark" class="w-full h-36 object-cover rounded">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 hover:bg-opacity-30 transition-all duration-300 rounded"></div>
+                        </div>
+                        <h3 class="text-sm font-medium mt-2">Dark</h3>
+                    </div>
+                    <div class="thumbnail-hover flex-none w-64 cursor-pointer">
+                        <div class="relative">
+                            <img src="./Netflix ajay_files/search-image(2)" alt="Money Heist" class="w-full h-36 object-cover rounded">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 hover:bg-opacity-30 transition-all duration-300 rounded"></div>
+                        </div>
+                        <h3 class="text-sm font-medium mt-2">Money Heist</h3>
+                    </div>
+                    <div class="thumbnail-hover flex-none w-64 cursor-pointer">
+                        <div class="relative">
+                            <img src="./Netflix ajay_files/search-image(3)" alt="The Umbrella Academy" class="w-full h-36 object-cover rounded">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 hover:bg-opacity-30 transition-all duration-300 rounded"></div>
+                        </div>
+                        <h3 class="text-sm font-medium mt-2">The Umbrella Academy</h3>
+                    </div>
+                    <div class="thumbnail-hover flex-none w-64 cursor-pointer">
+                        <div class="relative">
+                            <img src="./Netflix ajay_files/search-image(4)" alt="Ozark" class="w-full h-36 object-cover rounded">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 hover:bg-opacity-30 transition-all duration-300 rounded"></div>
+                        </div>
+                        <h3 class="text-sm font-medium mt-2">Ozark</h3>
+                    </div>
+                    <div class="thumbnail-hover flex-none w-64 cursor-pointer">
+                        <div class="relative">
+                            <img src="./Netflix ajay_files/search-image(5)" alt="Bridgerton" class="w-full h-36 object-cover rounded">
+                            <div class="absolute inset-0 bg-black bg-opacity-0 hover:bg-opacity-30 transition-all duration-300 rounded"></div>
+                        </div>
+                        <h3 class="text-sm font-medium mt-2">Bridgerton</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <div class="flex items-center justify-between mb-4">
+                    <h2 class="text-2xl font-bold">Continue Watching</h2>
+                    <div class="flex space-x-2">
+                        <button class="w-8 h-8 bg-gray-800 rounded-full flex items-center justify-center hover:bg-gray-700 transition-colors" onclick="scrollRow(&#39;continue&#39;, -1)">
+                            <div class="w-4 h-4 flex items-center justify-center">
+                                <i class="ri-arrow-left-s-line"></i>
+                            </div>
+                        </button>
+                        <button class="w-8 h-8 bg-gray-800 rounded-full flex items-center justify-center hover:bg-gray-700 transition-colors" onclick="scrollRow(&#39;continue&#39;, 1)">
+                            <div class="w-4 h-4 flex items-center justify-center">
+                                <i class="ri-arrow-right-s-line"></i>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+                <div id="continue" class="flex space-x-4 overflow-x-auto scroll-container content-row">
+                    <div class="thumbnail-hover flex-none w-64 cursor-pointer">
+                        <div class="relative">
+                            <img src="./Netflix ajay_files/search-image(6)" alt="The Crown" class="w-full h-36 object-cover rounded">
+                            <div class="absolute bottom-0 left-0 right-0 h-1 bg-gray-600 rounded-b">
+                                <div class="h-full bg-primary rounded-b progress-bar" style="--progress: 65%"></div>
+                            </div>
+                        </div>
+                        <h3 class="text-sm font-medium mt-2">The Crown</h3>
+                        <p class="text-xs text-gray-400">S4:E3 "Fairytale"</p>
+                    </div>
+                    <div class="thumbnail-hover flex-none w-64 cursor-pointer">
+                        <div class="relative">
+                            <img src="./Netflix ajay_files/search-image(7)" alt="Emily in Paris" class="w-full h-36 object-cover rounded">
+                            <div class="absolute bottom-0 left-0 right-0 h-1 bg-gray-600 rounded-b">
+                                <div class="h-full bg-primary rounded-b progress-bar" style="--progress: 30%"></div>
+                            </div>
+                        </div>
+                        <h3 class="text-sm font-medium mt-2">Emily in Paris</h3>
+                        <p class="text-xs text-gray-400">S2:E1 "Voulez-Vous Coucher Avec Moi?"</p>
+                    </div>
+                    <div class="thumbnail-hover flex-none w-64 cursor-pointer">
+                        <div class="relative">
+                            <img src="./Netflix ajay_files/search-image(8)" alt="Mindhunter" class="w-full h-36 object-cover rounded">
+                            <div class="absolute bottom-0 left-0 right-0 h-1 bg-gray-600 rounded-b">
+                                <div class="h-full bg-primary rounded-b progress-bar" style="--progress: 85%"></div>
+                            </div>
+                        </div>
+                        <h3 class="text-sm font-medium mt-2">Mindhunter</h3>
+                        <p class="text-xs text-gray-400">S1:E8 "Episode 8"</p>
+                    </div>
+                    <div class="thumbnail-hover flex-none w-64 cursor-pointer">
+                        <div class="relative">
+                            <img src="./Netflix ajay_files/search-image(9)" alt="BoJack Horseman" class="w-full h-36 object-cover rounded">
+                            <div class="absolute bottom-0 left-0 right-0 h-1 bg-gray-600 rounded-b">
+                                <div class="h-full bg-primary rounded-b progress-bar" style="--progress: 45%"></div>
+                            </div>
+                        </div>
+                        <h3 class="text-sm font-medium mt-2">BoJack Horseman</h3>
+                        <p class="text-xs text-gray-400">S3:E4 "Fish Out of Water"</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <div class="flex items-center justify-between mb-4">
+                    <h2 class="text-2xl font-bold">Popular on Netflix</h2>
+                    <div class="flex space-x-2">
+                        <button class="w-8 h-8 bg-gray-800 rounded-full flex items-center justify-center hover:bg-gray-700 transition-colors" onclick="scrollRow(&#39;popular&#39;, -1)">
+                            <div class="w-4 h-4 flex items-center justify-center">
+                                <i class="ri-arrow-left-s-line"></i>
+                            </div>
+                        </button>
+                        <button class="w-8 h-8 bg-gray-800 rounded-full flex items-center justify-center hover:bg-gray-700 transition-colors" onclick="scrollRow(&#39;popular&#39;, 1)">
+                            <div class="w-4 h-4 flex items-center justify-center">
+                                <i class="ri-arrow-right-s-line"></i>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+                <div id="popular" class="flex space-x-4 overflow-x-auto scroll-container content-row">
+                    <div class="thumbnail-hover flex-none w-64 cursor-pointer">
+                        <div class="relative">
+                            <img src="./Netflix ajay_files/search-image(10)" alt="Squid Game" class="w-full h-36 object-cover rounded">
+                            <div class="absolute top-2 left-2 bg-primary text-white px-2 py-1 text-xs rounded">#1</div>
+                        </div>
+                        <h3 class="text-sm font-medium mt-2">Squid Game</h3>
+                    </div>
+                    <div class="thumbnail-hover flex-none w-64 cursor-pointer">
+                        <div class="relative">
+                            <img src="./Netflix ajay_files/search-image(11)" alt="The Queen&#39;s Gambit" class="w-full h-36 object-cover rounded">
+                            <div class="absolute top-2 left-2 bg-primary text-white px-2 py-1 text-xs rounded">#2</div>
+                        </div>
+                        <h3 class="text-sm font-medium mt-2">The Queen's Gambit</h3>
+                    </div>
+                    <div class="thumbnail-hover flex-none w-64 cursor-pointer">
+                        <div class="relative">
+                            <img src="./Netflix ajay_files/search-image(12)" alt="Wednesday" class="w-full h-36 object-cover rounded">
+                            <div class="absolute top-2 left-2 bg-primary text-white px-2 py-1 text-xs rounded">#3</div>
+                        </div>
+                        <h3 class="text-sm font-medium mt-2">Wednesday</h3>
+                    </div>
+                    <div class="thumbnail-hover flex-none w-64 cursor-pointer">
+                        <div class="relative">
+                            <img src="./Netflix ajay_files/search-image(13)" alt="Dahmer" class="w-full h-36 object-cover rounded">
+                            <div class="absolute top-2 left-2 bg-primary text-white px-2 py-1 text-xs rounded">#4</div>
+                        </div>
+                        <h3 class="text-sm font-medium mt-2">Dahmer</h3>
+                    </div>
+                    <div class="thumbnail-hover flex-none w-64 cursor-pointer">
+                        <div class="relative">
+                            <img src="./Netflix ajay_files/search-image(14)" alt="Heartstopper" class="w-full h-36 object-cover rounded">
+                            <div class="absolute top-2 left-2 bg-primary text-white px-2 py-1 text-xs rounded">#5</div>
+                        </div>
+                        <h3 class="text-sm font-medium mt-2">Heartstopper</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <div class="flex items-center justify-between mb-4">
+                    <h2 class="text-2xl font-bold">New &amp; Popular</h2>
+                    <div class="flex space-x-2">
+                        <button class="w-8 h-8 bg-gray-800 rounded-full flex items-center justify-center hover:bg-gray-700 transition-colors" onclick="scrollRow(&#39;new&#39;, -1)">
+                            <div class="w-4 h-4 flex items-center justify-center">
+                                <i class="ri-arrow-left-s-line"></i>
+                            </div>
+                        </button>
+                        <button class="w-8 h-8 bg-gray-800 rounded-full flex items-center justify-center hover:bg-gray-700 transition-colors" onclick="scrollRow(&#39;new&#39;, 1)">
+                            <div class="w-4 h-4 flex items-center justify-center">
+                                <i class="ri-arrow-right-s-line"></i>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+                <div id="new" class="flex space-x-4 overflow-x-auto scroll-container content-row">
+                    <div class="thumbnail-hover flex-none w-64 cursor-pointer">
+                        <div class="relative">
+                            <img src="./Netflix ajay_files/search-image(15)" alt="Glass Onion" class="w-full h-36 object-cover rounded">
+                            <div class="absolute top-2 right-2 bg-green-600 text-white px-2 py-1 text-xs rounded">NEW</div>
+                        </div>
+                        <h3 class="text-sm font-medium mt-2">Glass Onion: A Knives Out Mystery</h3>
+                    </div>
+                    <div class="thumbnail-hover flex-none w-64 cursor-pointer">
+                        <div class="relative">
+                            <img src="./Netflix ajay_files/search-image(16)" alt="Purple Hearts" class="w-full h-36 object-cover rounded">
+                            <div class="absolute top-2 right-2 bg-green-600 text-white px-2 py-1 text-xs rounded">NEW</div>
+                        </div>
+                        <h3 class="text-sm font-medium mt-2">Purple Hearts</h3>
+                    </div>
+                    <div class="thumbnail-hover flex-none w-64 cursor-pointer">
+                        <div class="relative">
+                            <img src="./Netflix ajay_files/search-image(17)" alt="The Tinder Swindler" class="w-full h-36 object-cover rounded">
+                            <div class="absolute top-2 right-2 bg-green-600 text-white px-2 py-1 text-xs rounded">NEW</div>
+                        </div>
+                        <h3 class="text-sm font-medium mt-2">The Tinder Swindler</h3>
+                    </div>
+                    <div class="thumbnail-hover flex-none w-64 cursor-pointer">
+                        <div class="relative">
+                            <img src="./Netflix ajay_files/search-image(18)" alt="All Quiet on the Western Front" class="w-full h-36 object-cover rounded">
+                            <div class="absolute top-2 right-2 bg-green-600 text-white px-2 py-1 text-xs rounded">NEW</div>
+                        </div>
+                        <h3 class="text-sm font-medium mt-2">All Quiet on the Western Front</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 px-8 py-12 mt-16">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex space-x-6 mb-8">
+                <div class="w-6 h-6 flex items-center justify-center">
+                    <i class="ri-facebook-fill text-gray-400 hover:text-white cursor-pointer"></i>
+                </div>
+                <div class="w-6 h-6 flex items-center justify-center">
+                    <i class="ri-instagram-line text-gray-400 hover:text-white cursor-pointer"></i>
+                </div>
+                <div class="w-6 h-6 flex items-center justify-center">
+                    <i class="ri-twitter-line text-gray-400 hover:text-white cursor-pointer"></i>
+                </div>
+                <div class="w-6 h-6 flex items-center justify-center">
+                    <i class="ri-youtube-line text-gray-400 hover:text-white cursor-pointer"></i>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div class="space-y-3">
+                    <a href="https://readdy.link/share/1bbf9133c039ffeb255b486f3075360e#" class="block text-gray-400 hover:text-white text-sm">FAQ</a>
+                    <a href="https://readdy.link/share/1bbf9133c039ffeb255b486f3075360e#" class="block text-gray-400 hover:text-white text-sm">Investor Relations</a>
+                    <a href="https://readdy.link/share/1bbf9133c039ffeb255b486f3075360e#" class="block text-gray-400 hover:text-white text-sm">Privacy</a>
+                    <a href="https://readdy.link/share/1bbf9133c039ffeb255b486f3075360e#" class="block text-gray-400 hover:text-white text-sm">Speed Test</a>
+                </div>
+                <div class="space-y-3">
+                    <a href="https://readdy.link/share/1bbf9133c039ffeb255b486f3075360e#" class="block text-gray-400 hover:text-white text-sm">Help Center</a>
+                    <a href="https://readdy.link/share/1bbf9133c039ffeb255b486f3075360e#" class="block text-gray-400 hover:text-white text-sm">Jobs</a>
+                    <a href="https://readdy.link/share/1bbf9133c039ffeb255b486f3075360e#" class="block text-gray-400 hover:text-white text-sm">Cookie Preferences</a>
+                    <a href="https://readdy.link/share/1bbf9133c039ffeb255b486f3075360e#" class="block text-gray-400 hover:text-white text-sm">Legal Notices</a>
+                </div>
+                <div class="space-y-3">
+                    <a href="https://readdy.link/share/1bbf9133c039ffeb255b486f3075360e#" class="block text-gray-400 hover:text-white text-sm">Account</a>
+                    <a href="https://readdy.link/share/1bbf9133c039ffeb255b486f3075360e#" class="block text-gray-400 hover:text-white text-sm">Ways to Watch</a>
+                    <a href="https://readdy.link/share/1bbf9133c039ffeb255b486f3075360e#" class="block text-gray-400 hover:text-white text-sm">Corporate Information</a>
+                    <a href="https://readdy.link/share/1bbf9133c039ffeb255b486f3075360e#" class="block text-gray-400 hover:text-white text-sm">Only on Netflix</a>
+                </div>
+                <div class="space-y-3">
+                    <a href="https://readdy.link/share/1bbf9133c039ffeb255b486f3075360e#" class="block text-gray-400 hover:text-white text-sm">Media Center</a>
+                    <a href="https://readdy.link/share/1bbf9133c039ffeb255b486f3075360e#" class="block text-gray-400 hover:text-white text-sm">Terms of Use</a>
+                    <a href="https://readdy.link/share/1bbf9133c039ffeb255b486f3075360e#" class="block text-gray-400 hover:text-white text-sm">Contact Us</a>
+                </div>
+            </div>
+            
+            <div class="border border-gray-600 inline-block px-4 py-2 mb-6">
+                <span class="text-gray-400 text-sm">Service Code</span>
+            </div>
+            
+            <p class="text-gray-400 text-sm">© 1997-2025 Netflix, Inc.</p>
+        </div>
+    </footer>
+
+    <script type="text/javascript" crossorigin="anonymous" src="./Netflix ajay_files/surveys.js.download"></script><script type="text/javascript" crossorigin="anonymous" src="./Netflix ajay_files/dead-clicks-autocapture.js.download"></script><script type="text/javascript" crossorigin="anonymous" src="./Netflix ajay_files/config.js.download"></script><script id="scroll-functionality">
+        function scrollRow(rowId, direction) {
+            const row = document.getElementById(rowId);
+            const scrollAmount = 300;
+            row.scrollBy({
+                left: direction * scrollAmount,
+                behavior: 'smooth'
+            });
+        }
+    </script>
+
+    <script id="header-scroll-effect">
+        document.addEventListener('DOMContentLoaded', function() {
+            const header = document.querySelector('header');
+            let lastScrollY = window.scrollY;
+
+            window.addEventListener('scroll', function() {
+                const currentScrollY = window.scrollY;
+                
+                if (currentScrollY > 100) {
+                    header.classList.add('bg-black');
+                    header.classList.remove('bg-opacity-90');
+                } else {
+                    header.classList.remove('bg-black');
+                    header.classList.add('bg-opacity-90');
+                }
+                
+                lastScrollY = currentScrollY;
+            });
+        });
+    </script>
+
+    <script id="thumbnail-interactions">
+        document.addEventListener('DOMContentLoaded', function() {
+            const thumbnails = document.querySelectorAll('.thumbnail-hover');
+            
+            thumbnails.forEach(thumbnail => {
+                thumbnail.addEventListener('mouseenter', function() {
+                    this.style.zIndex = '20';
+                });
+                
+                thumbnail.addEventListener('mouseleave', function() {
+                    this.style.zIndex = '1';
+                });
+            });
+        });
+    </script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = 'H4KrZVyybzhOPhK1-1xdig';
+    window.host = 'readdy.ai';
+</script>
+<script src="./Netflix ajay_files/share.js.download"></script>
+<div id="watermark" class="group" style="position: fixed; bottom: 48px; right: 46px; width: 184px; height: 39px; background-color: rgb(240, 240, 240); border-style: solid; border-width: 3px; border-radius: 12px; border-image-slice: 3; border-image-width: 3px; border-image-outset: 0; border-color: rgb(229, 231, 235); display: flex; align-items: center; justify-content: center; cursor: pointer;"><div class="designed-by" style="color: rgb(93, 93, 93); font-family: &quot;Secular One&quot;; font-size: 12px; line-height: 20px; font-weight: 400; padding-left: 12px;">Designed by</div><img src="./Netflix ajay_files/watermark.png" style="width: 86px; margin-left: 0px;"></div></body></html>
